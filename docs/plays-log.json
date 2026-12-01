@@ -100,9 +100,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "win",
+    "profit": 2.4,
+    "settled_date": "2026-12-01"
   },
   {
     "date": "2026-12-01",
@@ -121,9 +121,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "loss",
+    "profit": -1.0,
+    "settled_date": "2026-12-01"
   },
   {
     "date": "2026-12-01",
