@@ -1,11 +1,36 @@
 {
   "mode": "live",
-  "updated": "2026-12-03 11:59 UTC",
-  "credits_remaining": 426,
+  "updated": "2026-12-03 14:41 UTC",
+  "credits_remaining": 410,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
-  "arbs": [],
+  "arbs": [
+    {
+      "sport": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "event": "New York Giants @ Seattle Seahawks",
+      "commence_time": "2026-12-13T21:25:00Z",
+      "market": "Spread",
+      "outcome": "New York Giants +7.0",
+      "book": "DraftKings",
+      "prices": [
+        -108,
+        110
+      ],
+      "outcome_a": "New York Giants +7.0",
+      "book_a": "DraftKings",
+      "price_a": -108,
+      "outcome_b": "Seattle Seahawks -7.0",
+      "book_b": "LowVig.ag",
+      "price_b": 110,
+      "combined_implied_pct": 99.54,
+      "roi_pct": 0.46,
+      "stake_a": 52.16,
+      "stake_b": 47.84,
+      "guaranteed_profit": 0.46
+    }
+  ],
   "model_props": [],
   "model_error": null
 }
