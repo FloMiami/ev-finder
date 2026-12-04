@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "updated": "2026-12-03 14:41 UTC",
-  "credits_remaining": 410,
+  "updated": "2026-12-04 11:59 UTC",
+  "credits_remaining": 394,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
@@ -29,6 +29,30 @@
       "stake_a": 52.16,
       "stake_b": 47.84,
       "guaranteed_profit": 0.46
+    },
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "Tennessee St Tigers @ Grambling St Tigers",
+      "commence_time": "2026-12-04T23:00:00Z",
+      "market": "Moneyline",
+      "outcome": "Grambling St Tigers",
+      "book": "Bovada",
+      "prices": [
+        280,
+        -275
+      ],
+      "outcome_a": "Grambling St Tigers",
+      "book_a": "Bovada",
+      "price_a": 280,
+      "outcome_b": "Tennessee St Tigers",
+      "book_b": "FanDuel",
+      "price_b": -275,
+      "combined_implied_pct": 99.65,
+      "roi_pct": 0.35,
+      "stake_a": 26.41,
+      "stake_b": 73.59,
+      "guaranteed_profit": 0.35
     }
   ],
   "model_props": [],
