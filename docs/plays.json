@@ -1,7 +1,7 @@
 {
   "mode": "live",
-  "updated": "2026-12-04 11:59 UTC",
-  "credits_remaining": 394,
+  "updated": "2026-12-04 20:28 UTC",
+  "credits_remaining": 378,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
@@ -33,26 +33,26 @@
     {
       "sport": "basketball_ncaab",
       "sport_title": "NCAAB",
-      "event": "Tennessee St Tigers @ Grambling St Tigers",
-      "commence_time": "2026-12-04T23:00:00Z",
+      "event": "Arizona Wildcats @ St. John's Red Storm",
+      "commence_time": "2026-12-05T17:00:00Z",
       "market": "Moneyline",
-      "outcome": "Grambling St Tigers",
-      "book": "Bovada",
+      "outcome": "Arizona Wildcats",
+      "book": "BetRivers",
       "prices": [
-        280,
-        -275
+        138,
+        -137
       ],
-      "outcome_a": "Grambling St Tigers",
-      "book_a": "Bovada",
-      "price_a": 280,
-      "outcome_b": "Tennessee St Tigers",
+      "outcome_a": "Arizona Wildcats",
+      "book_a": "BetRivers",
+      "price_a": 138,
+      "outcome_b": "St. John's Red Storm",
       "book_b": "FanDuel",
-      "price_b": -275,
-      "combined_implied_pct": 99.65,
-      "roi_pct": 0.35,
-      "stake_a": 26.41,
-      "stake_b": 73.59,
-      "guaranteed_profit": 0.35
+      "price_b": -137,
+      "combined_implied_pct": 99.82,
+      "roi_pct": 0.18,
+      "stake_a": 42.09,
+      "stake_b": 57.91,
+      "guaranteed_profit": 0.18
     }
   ],
   "model_props": [],
