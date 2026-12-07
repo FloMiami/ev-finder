@@ -562,9 +562,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "win",
+    "profit": 1.0,
+    "settled_date": "2026-12-07"
   },
   {
     "date": "2026-12-06",
@@ -583,9 +583,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "win",
+    "profit": 0.7519,
+    "settled_date": "2026-12-07"
   },
   {
     "date": "2026-12-06",
@@ -625,9 +625,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "win",
+    "profit": 0.4505,
+    "settled_date": "2026-12-07"
   },
   {
     "date": "2026-12-06",
@@ -688,9 +688,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "win",
+    "profit": 0.7407,
+    "settled_date": "2026-12-07"
   },
   {
     "date": "2026-12-06",
@@ -751,9 +751,9 @@
     "source": "consensus",
     "projection": null,
     "p_over": null,
-    "status": "pending",
-    "profit": null,
-    "settled_date": null
+    "status": "loss",
+    "profit": -1.0,
+    "settled_date": "2026-12-07"
   },
   {
     "date": "2026-12-06",
