@@ -112,7 +112,7 @@
       "date": "2026-12-08",
       "event_id": "202612080ATL",
       "flagged_at": "2026-12-08T11:59:12.720890+00:00",
-      "graded_at": null,
+      "graded_at": "2026-12-09T11:59:22.139019+00:00",
       "home": "ATL",
       "median_move": 2.0,
       "n_books": 16,
@@ -135,10 +135,10 @@
         "pin": 2.0
       },
       "price": -102,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": 98.04,
+      "result": "win",
+      "score_away": 111,
+      "score_home": 97,
       "side": "BOS",
       "side_line": -5.5,
       "tipoff": "2026-12-08T19:00:00-05:00"
@@ -151,7 +151,7 @@
       "date": "2026-12-08",
       "event_id": "202612080MEM",
       "flagged_at": "2026-12-08T23:15:39.576249+00:00",
-      "graded_at": null,
+      "graded_at": "2026-12-09T11:59:22.139019+00:00",
       "home": "MEM",
       "median_move": 2.0,
       "n_books": 15,
@@ -173,10 +173,10 @@
         "pin": 2.0
       },
       "price": -103,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": 97.09,
+      "result": "win",
+      "score_away": 109,
+      "score_home": 91,
       "side": "SAS",
       "side_line": -9.5,
       "tipoff": "2026-12-08T21:30:00-05:00"
@@ -184,12 +184,12 @@
   ],
   "record": {
     "flags": 5,
-    "graded": 3,
+    "graded": 5,
     "losses": 3,
-    "profit": -300.0,
+    "profit": -104.87,
     "pushes": 0,
-    "roi": -1.0,
-    "wins": 0
+    "roi": -0.2097,
+    "wins": 2
   },
   "rule": "NBA spreads, follow the line move >= 2.0 points (median move across real sportsbooks), flat $100, paper only",
   "status": "forward test, NOT a verified winner"
