@@ -1,11 +1,101 @@
 {
   "mode": "live",
-  "updated": "2026-12-12 05:24 UTC",
-  "credits_remaining": 169,
+  "updated": "2026-12-12 11:59 UTC",
+  "credits_remaining": 153,
   "min_edge": 0.03,
   "error": null,
-  "plays": [],
-  "arbs": [],
+  "plays": [
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "North Florida Ospreys @ South Dakota Coyotes",
+      "commence_time": "2026-12-12T19:00:00Z",
+      "market": "Moneyline",
+      "outcome": "North Florida Ospreys",
+      "book": "DraftKings",
+      "book_price": 324,
+      "fair_price": 271,
+      "consensus_prob": 0.2692,
+      "implied_prob": 0.2358,
+      "edge_pp": 3.34,
+      "ev_pct": 14.2,
+      "tag": "THIN"
+    }
+  ],
+  "arbs": [
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "North Florida Ospreys @ South Dakota Coyotes",
+      "commence_time": "2026-12-12T19:00:00Z",
+      "market": "Moneyline",
+      "outcome": "North Florida Ospreys",
+      "book": "DraftKings",
+      "prices": [
+        324,
+        -300
+      ],
+      "outcome_a": "North Florida Ospreys",
+      "book_a": "DraftKings",
+      "price_a": 324,
+      "outcome_b": "South Dakota Coyotes",
+      "book_b": "Bovada",
+      "price_b": -300,
+      "combined_implied_pct": 98.58,
+      "roi_pct": 1.44,
+      "stake_a": 23.92,
+      "stake_b": 76.08,
+      "guaranteed_profit": 1.44
+    },
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "Norfolk St Spartans @ Hampton Pirates",
+      "commence_time": "2026-12-12T21:00:00Z",
+      "market": "Moneyline",
+      "outcome": "Hampton Pirates",
+      "book": "Bovada",
+      "prices": [
+        -185,
+        190
+      ],
+      "outcome_a": "Hampton Pirates",
+      "book_a": "Bovada",
+      "price_a": -185,
+      "outcome_b": "Norfolk St Spartans",
+      "book_b": "BetRivers",
+      "price_b": 190,
+      "combined_implied_pct": 99.4,
+      "roi_pct": 0.61,
+      "stake_a": 65.31,
+      "stake_b": 34.69,
+      "guaranteed_profit": 0.61
+    },
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "Longwood Lancers @ Delaware St Hornets",
+      "commence_time": "2026-12-12T19:00:00Z",
+      "market": "Moneyline",
+      "outcome": "Delaware St Hornets",
+      "book": "Bovada",
+      "prices": [
+        225,
+        -220
+      ],
+      "outcome_a": "Delaware St Hornets",
+      "book_a": "Bovada",
+      "price_a": 225,
+      "outcome_b": "Longwood Lancers",
+      "book_b": "FanDuel",
+      "price_b": -220,
+      "combined_implied_pct": 99.52,
+      "roi_pct": 0.48,
+      "stake_a": 30.92,
+      "stake_b": 69.08,
+      "guaranteed_profit": 0.48
+    }
+  ],
   "model_props": [],
   "model_error": null
 }

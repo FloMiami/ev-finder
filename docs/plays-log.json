@@ -1195,5 +1195,26 @@
     "status": "pending",
     "profit": null,
     "settled_date": null
+  },
+  {
+    "date": "2026-12-12",
+    "sport": "basketball_ncaab",
+    "sport_title": "NCAAB",
+    "event": "North Florida Ospreys @ South Dakota Coyotes",
+    "commence_time": "2026-12-12T19:00:00Z",
+    "market": "Moneyline",
+    "outcome": "North Florida Ospreys",
+    "book": "DraftKings",
+    "book_price": 324,
+    "fair_price": 271,
+    "edge_pp": 3.34,
+    "ev_pct": 14.2,
+    "tag": "THIN",
+    "source": "consensus",
+    "projection": null,
+    "p_over": null,
+    "status": "pending",
+    "profit": null,
+    "settled_date": null
   }
 ]
