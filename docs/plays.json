@@ -1,36 +1,11 @@
 {
   "mode": "live",
-  "updated": "2026-12-14 11:59 UTC",
-  "credits_remaining": 107,
+  "updated": "2026-12-15 09:41 UTC",
+  "credits_remaining": 91,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
-  "arbs": [
-    {
-      "sport": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "event": "Jacksonville Jaguars @ Houston Texans",
-      "commence_time": "2026-12-20T18:00:00Z",
-      "market": "Moneyline",
-      "outcome": "Houston Texans",
-      "book": "BetOnline.ag",
-      "prices": [
-        132,
-        -127
-      ],
-      "outcome_a": "Houston Texans",
-      "book_a": "BetOnline.ag",
-      "price_a": 132,
-      "outcome_b": "Jacksonville Jaguars",
-      "book_b": "BetRivers",
-      "price_b": -127,
-      "combined_implied_pct": 99.05,
-      "roi_pct": 0.96,
-      "stake_a": 43.52,
-      "stake_b": 56.48,
-      "guaranteed_profit": 0.96
-    }
-  ],
+  "arbs": [],
   "model_props": [],
   "model_error": null
 }
