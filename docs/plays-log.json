@@ -1426,5 +1426,26 @@
     "status": "win",
     "profit": 7.5,
     "settled_date": "2026-12-14"
+  },
+  {
+    "date": "2026-12-16",
+    "sport": "americanfootball_nfl",
+    "sport_title": "NFL",
+    "event": "Seattle Seahawks @ Philadelphia Eagles",
+    "commence_time": "2026-12-19T22:00:00Z",
+    "market": "Moneyline",
+    "outcome": "Philadelphia Eagles",
+    "book": "FanDuel",
+    "book_price": 610,
+    "fair_price": 471,
+    "edge_pp": 3.42,
+    "ev_pct": 24.3,
+    "tag": "THIN",
+    "source": "consensus",
+    "projection": null,
+    "p_over": null,
+    "status": "pending",
+    "profit": null,
+    "settled_date": null
   }
 ]
