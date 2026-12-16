@@ -1,11 +1,36 @@
 {
   "mode": "live",
-  "updated": "2026-12-16 05:40 UTC",
-  "credits_remaining": 61,
+  "updated": "2026-12-16 11:59 UTC",
+  "credits_remaining": 47,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
-  "arbs": [],
+  "arbs": [
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "Akron Zips @ Buffalo Bulls",
+      "commence_time": "2026-12-16T23:30:00Z",
+      "market": "Spread",
+      "outcome": "Akron Zips -4.5",
+      "book": "BetRivers",
+      "prices": [
+        110,
+        -106
+      ],
+      "outcome_a": "Akron Zips -4.5",
+      "book_a": "BetRivers",
+      "price_a": 110,
+      "outcome_b": "Buffalo Bulls +4.5",
+      "book_b": "LowVig.ag",
+      "price_b": -106,
+      "combined_implied_pct": 99.08,
+      "roi_pct": 0.93,
+      "stake_a": 48.06,
+      "stake_b": 51.94,
+      "guaranteed_profit": 0.93
+    }
+  ],
   "model_props": [],
   "model_error": null
 }
