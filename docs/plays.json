@@ -1,53 +1,11 @@
 {
   "mode": "live",
-  "updated": "2026-12-16 20:52 UTC",
-  "credits_remaining": 38,
+  "updated": "2026-12-17 11:59 UTC",
+  "credits_remaining": 29,
   "min_edge": 0.03,
   "error": null,
-  "plays": [
-    {
-      "sport": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "event": "Seattle Seahawks @ Philadelphia Eagles",
-      "commence_time": "2026-12-19T22:00:00Z",
-      "market": "Moneyline",
-      "outcome": "Philadelphia Eagles",
-      "book": "FanDuel",
-      "book_price": 610,
-      "fair_price": 471,
-      "consensus_prob": 0.175,
-      "implied_prob": 0.1408,
-      "edge_pp": 3.42,
-      "ev_pct": 24.3,
-      "tag": "THIN"
-    }
-  ],
-  "arbs": [
-    {
-      "sport": "americanfootball_nfl",
-      "sport_title": "NFL",
-      "event": "Seattle Seahawks @ Philadelphia Eagles",
-      "commence_time": "2026-12-19T22:00:00Z",
-      "market": "Moneyline",
-      "outcome": "Philadelphia Eagles",
-      "book": "FanDuel",
-      "prices": [
-        610,
-        -600
-      ],
-      "outcome_a": "Philadelphia Eagles",
-      "book_a": "FanDuel",
-      "price_a": 610,
-      "outcome_b": "Seattle Seahawks",
-      "book_b": "BetUS",
-      "price_b": -600,
-      "combined_implied_pct": 99.8,
-      "roi_pct": 0.2,
-      "stake_a": 14.11,
-      "stake_b": 85.89,
-      "guaranteed_profit": 0.2
-    }
-  ],
+  "plays": [],
+  "arbs": [],
   "model_props": [],
   "model_error": null
 }
