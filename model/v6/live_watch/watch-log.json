@@ -265,7 +265,7 @@
       "date": "2026-12-17",
       "event_id": "202612170PHI",
       "flagged_at": "2026-12-17T11:59:26.742481+00:00",
-      "graded_at": null,
+      "graded_at": "2026-12-18T11:59:47.954804+00:00",
       "home": "PHI",
       "median_move": -2.0,
       "n_books": 15,
@@ -287,10 +287,10 @@
         "pin": 0.0
       },
       "price": -110,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": -100.0,
+      "result": "loss",
+      "score_away": 108,
+      "score_home": 111,
       "side": "PHI",
       "side_line": -7.5,
       "tipoff": "2026-12-17T19:00:00-05:00"
@@ -303,7 +303,7 @@
       "date": "2026-12-17",
       "event_id": "202612170DEN",
       "flagged_at": "2026-12-17T11:59:26.742481+00:00",
-      "graded_at": null,
+      "graded_at": "2026-12-18T11:59:47.954804+00:00",
       "home": "DEN",
       "median_move": 3.0,
       "n_books": 15,
@@ -325,10 +325,10 @@
         "pin": 2.5
       },
       "price": 104,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": 104.0,
+      "result": "win",
+      "score_away": 122,
+      "score_home": 115,
       "side": "ATL",
       "side_line": 4.5,
       "tipoff": "2026-12-17T21:00:00-05:00"
@@ -336,12 +336,12 @@
   ],
   "record": {
     "flags": 9,
-    "graded": 7,
-    "losses": 4,
-    "profit": -104.87,
+    "graded": 9,
+    "losses": 5,
+    "profit": -100.87,
     "pushes": 0,
-    "roi": -0.1498,
-    "wins": 3
+    "roi": -0.1121,
+    "wins": 4
   },
   "rule": "NBA spreads, follow the line move >= 2.0 points (median move across real sportsbooks), flat $100, paper only",
   "status": "forward test, NOT a verified winner"

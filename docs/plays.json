@@ -1,11 +1,60 @@
 {
   "mode": "live",
-  "updated": "2026-12-17 17:45 UTC",
-  "credits_remaining": 20,
+  "updated": "2026-12-18 11:59 UTC",
+  "credits_remaining": 11,
   "min_edge": 0.03,
   "error": null,
   "plays": [],
-  "arbs": [],
+  "arbs": [
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "High Point Panthers @ LSU Tigers",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "market": "Moneyline",
+      "outcome": "High Point Panthers",
+      "book": "BetRivers",
+      "prices": [
+        330,
+        -325
+      ],
+      "outcome_a": "High Point Panthers",
+      "book_a": "BetRivers",
+      "price_a": 330,
+      "outcome_b": "LSU Tigers",
+      "book_b": "BetMGM",
+      "price_b": -325,
+      "combined_implied_pct": 99.73,
+      "roi_pct": 0.27,
+      "stake_a": 23.32,
+      "stake_b": 76.68,
+      "guaranteed_profit": 0.27
+    },
+    {
+      "sport": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "event": "N Colorado Bears @ Charleston Cougars",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "market": "Spread",
+      "outcome": "Charleston Cougars -12.5",
+      "book": "BetRivers",
+      "prices": [
+        100,
+        101
+      ],
+      "outcome_a": "Charleston Cougars -12.5",
+      "book_a": "BetRivers",
+      "price_a": 100,
+      "outcome_b": "N Colorado Bears +12.5",
+      "book_b": "LowVig.ag",
+      "price_b": 101,
+      "combined_implied_pct": 99.75,
+      "roi_pct": 0.25,
+      "stake_a": 50.12,
+      "stake_b": 49.88,
+      "guaranteed_profit": 0.25
+    }
+  ],
   "model_props": [],
   "model_error": null
 }
