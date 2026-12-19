@@ -1,36 +1,11 @@
 {
   "mode": "live",
-  "updated": "2026-12-18 17:29 UTC",
-  "credits_remaining": 2,
+  "updated": "2026-12-19 11:59 UTC",
+  "credits_remaining": null,
   "min_edge": 0.03,
-  "error": null,
+  "error": "nba: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_nba/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american; ncaab: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american; nfl: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/americanfootball_nfl/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american",
   "plays": [],
-  "arbs": [
-    {
-      "sport": "basketball_nba",
-      "sport_title": "NBA",
-      "event": "Los Angeles Lakers @ Minnesota Timberwolves",
-      "commence_time": "2026-12-19T01:10:00Z",
-      "market": "Moneyline",
-      "outcome": "Los Angeles Lakers",
-      "book": "LowVig.ag",
-      "prices": [
-        141,
-        -139
-      ],
-      "outcome_a": "Los Angeles Lakers",
-      "book_a": "LowVig.ag",
-      "price_a": 141,
-      "outcome_b": "Minnesota Timberwolves",
-      "book_b": "BetRivers",
-      "price_b": -139,
-      "combined_implied_pct": 99.65,
-      "roi_pct": 0.35,
-      "stake_a": 41.64,
-      "stake_b": 58.36,
-      "guaranteed_profit": 0.35
-    }
-  ],
+  "arbs": [],
   "model_props": [],
   "model_error": null
 }
