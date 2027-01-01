@@ -1,11 +1,36 @@
 {
   "mode": "live",
-  "updated": "2026-12-31 19:37 UTC",
-  "credits_remaining": null,
+  "updated": "2027-01-01 11:59 UTC",
+  "credits_remaining": 484,
   "min_edge": 0.03,
-  "error": "nba: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_nba/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american; ncaab: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american; nfl: 401 Client Error: Unauthorized for url: https://api.the-odds-api.com/v4/sports/americanfootball_nfl/odds?apiKey=cda9a194d96f283a1fb9f08d54566b2e&regions=us&markets=h2h%2Cspreads%2Ctotals&oddsFormat=american",
+  "error": null,
   "plays": [],
-  "arbs": [],
+  "arbs": [
+    {
+      "sport": "americanfootball_nfl",
+      "sport_title": "NFL",
+      "event": "Philadelphia Eagles @ San Francisco 49ers",
+      "commence_time": "2027-01-03T21:26:00Z",
+      "market": "Moneyline",
+      "outcome": "Philadelphia Eagles",
+      "book": "BetUS",
+      "prices": [
+        1050,
+        -1000
+      ],
+      "outcome_a": "Philadelphia Eagles",
+      "book_a": "BetUS",
+      "price_a": 1050,
+      "outcome_b": "San Francisco 49ers",
+      "book_b": "BetRivers",
+      "price_b": -1000,
+      "combined_implied_pct": 99.6,
+      "roi_pct": 0.4,
+      "stake_a": 8.73,
+      "stake_b": 91.27,
+      "guaranteed_profit": 0.4
+    }
+  ],
   "model_props": [],
   "model_error": null
 }
