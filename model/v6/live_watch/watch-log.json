@@ -1163,7 +1163,7 @@
       "date": "2027-01-01",
       "event_id": "202701010MIL",
       "flagged_at": "2027-01-01T19:33:52.829229+00:00",
-      "graded_at": null,
+      "graded_at": "2027-01-02T11:59:16.044466+00:00",
       "home": "MIL",
       "median_move": 2.0,
       "n_books": 13,
@@ -1183,10 +1183,10 @@
         "pin": 2.0
       },
       "price": 107,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": -100.0,
+      "result": "loss",
+      "score_away": 113,
+      "score_home": 101,
       "side": "PHI",
       "side_line": -13.5,
       "tipoff": "2027-01-01T20:00:00-05:00"
@@ -1199,7 +1199,7 @@
       "date": "2027-01-01",
       "event_id": "202701010HOU",
       "flagged_at": "2027-01-01T19:33:52.829229+00:00",
-      "graded_at": null,
+      "graded_at": "2027-01-02T11:59:16.044466+00:00",
       "home": "HOU",
       "median_move": 2.0,
       "n_books": 13,
@@ -1219,10 +1219,10 @@
         "pin": 3.0
       },
       "price": -108,
-      "profit": null,
-      "result": null,
-      "score_away": null,
-      "score_home": null,
+      "profit": 92.59,
+      "result": "win",
+      "score_away": 114,
+      "score_home": 104,
       "side": "DAL",
       "side_line": 13.5,
       "tipoff": "2027-01-01T20:30:00-05:00"
@@ -1230,12 +1230,12 @@
   ],
   "record": {
     "flags": 33,
-    "graded": 31,
-    "losses": 20,
-    "profit": -912.72,
+    "graded": 33,
+    "losses": 21,
+    "profit": -920.13,
     "pushes": 0,
-    "roi": -0.2944,
-    "wins": 11
+    "roi": -0.2788,
+    "wins": 12
   },
   "rule": "NBA spreads, follow the line move >= 2.0 points (median move across real sportsbooks), flat $100, paper only",
   "status": "forward test, NOT a verified winner"
